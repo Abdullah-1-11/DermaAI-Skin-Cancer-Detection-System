@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DermaAI – Skin Cancer Detection System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="left-panel" id="leftpanel">
+            <div class="heading">
+                <h2>Upload Skin Image for AI-Based Detection</h2>
+            </div>
+            <div class="upload">
+                <input type="file" name="photo" id="photo" accept="image/*" required>
+                <img src="" alt="Image preview" id="preview">
+                <button onclick="predict()">Predict</button>
+            </div>
+        </div>
+
+
+        <div class="right-panel" id="rightpanel">
+            <div class="output">
+                <h2>Prediction</h2>
+                <p id="output"></p>
+                <p id="confidence"></p>
+                <img id="gradcam" alt="GradCAM Result"
+                    style="display:none; width:100%; margin-top:15px; border-radius:10px;">
+                <button onclick="download()" id="showbutton" style="display: none;">Download</button>
+            </div>
+        </div>
+
+        
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

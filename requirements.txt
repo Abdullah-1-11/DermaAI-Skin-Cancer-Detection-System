@@ -1,0 +1,27 @@
+# ===============================
+# DermaAI - Project Requirements
+# ===============================
+
+# Deep Learning Framework
+torch
+torchvision
+
+# Data Processing
+pandas
+numpy
+scikit-learn
+
+# Image Processing
+Pillow
+opencv-python
+
+# Grad-CAM (Explainable AI)
+pytorch-grad-cam
+
+# Backend API
+fastapi
+uvicorn
+python-multipart
+
+# Utilities
+matplotlib
